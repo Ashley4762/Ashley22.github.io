@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jirakorn | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jirakorn | Portfolio</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
     <nav>
-        <h2 class="logo">JIRAKORN</h2>
+        <h2>JIRAKORN</h2>
 
         <ul>
             <li><a href="#about">About</a></li>
@@ -20,40 +21,46 @@
         </ul>
     </nav>
 
-    <div class="hero">
-        <div class="hero-text">
-            <h1>Hello, I'm <span>Jirakorn</span></h1>
-            <h3>Computer Science Student</h3>
+    <section class="hero">
 
-            <p>
-                Passionate about Web Development,
-                Java Programming and Computer Graphics.
-            </p>
+        <img src="profile.jpg" class="profile">
 
-            <a href="#projects" class="btn">View My Work</a>
-        </div>
+        <h1>JIRAKORN</h1>
 
-        <div class="hero-image">
-            <img src="assets/profile.jpg" alt="profile">
-        </div>
-    </div>
+        <h3>Computer Science Student</h3>
+
+        <p>
+            Passionate about Web Development,
+            Computer Graphics,
+            and Java Programming.
+        </p>
+
+        <a href="#projects" class="btn">
+            View Portfolio
+        </a>
+
+    </section>
+
 </header>
 
 <section id="about">
 
-    <h2>About Me</h2>
+<h2>About Me</h2>
 
-    <div class="card">
+<div class="card">
 
-        <p>
-            I am a Computer Science student who enjoys creating
-            websites and graphics programming using HTML5 Canvas.
+<p>
 
-            I like learning new technologies and developing
-            practical software that solves real-world problems.
-        </p>
+I am a Computer Science student interested in
+Web Development, Computer Graphics,
+and Software Engineering.
 
-    </div>
+I enjoy creating interactive web applications
+using HTML, CSS, JavaScript, and Java.
+
+</p>
+
+</div>
 
 </section>
 
@@ -61,55 +68,59 @@
 
 <h2>Skills</h2>
 
-<div class="skills">
+<div class="grid">
 
-<div class="skill">
+<div class="box">
+<h3>Frontend</h3>
 
-<p>HTML</p>
+<p>
 
-<div class="bar">
-<div class="fill html"></div>
-</div>
+HTML5<br>
+CSS3<br>
+JavaScript
 
-</div>
-
-<div class="skill">
-
-<p>CSS</p>
-
-<div class="bar">
-<div class="fill css"></div>
-</div>
+</p>
 
 </div>
 
-<div class="skill">
+<div class="box">
 
-<p>JavaScript</p>
+<h3>Programming</h3>
 
-<div class="bar">
-<div class="fill js"></div>
-</div>
+<p>
 
-</div>
+Java<br>
+Object-Oriented Programming
 
-<div class="skill">
-
-<p>Java</p>
-
-<div class="bar">
-<div class="fill java"></div>
-</div>
+</p>
 
 </div>
 
-<div class="skill">
+<div class="box">
 
-<p>Git</p>
+<h3>Graphics</h3>
 
-<div class="bar">
-<div class="fill git"></div>
+<p>
+
+HTML5 Canvas<br>
+Raster Graphics<br>
+Sprite Animation
+
+</p>
+
 </div>
+
+<div class="box">
+
+<h3>Tools</h3>
+
+<p>
+
+GitHub<br>
+VS Code<br>
+NetBeans
+
+</p>
 
 </div>
 
@@ -121,15 +132,16 @@
 
 <h2>Projects</h2>
 
-<div class="project-container">
+<div class="projects">
 
 <div class="project">
 
-<h3>Raster Graphics</h3>
+<h3>Raster Graphics Editor</h3>
 
 <p>
 
-HTML5 Canvas Project
+Interactive graphics application
+developed using HTML5 Canvas.
 
 </p>
 
@@ -137,20 +149,30 @@ HTML5 Canvas Project
 
 <li>Pixel Drawing</li>
 
-<li>Draw Line</li>
+<li>Line Algorithm</li>
 
 <li>Rectangle</li>
 
+<li>Gradient</li>
+
 <li>Ellipse</li>
+
+<li>Sprite Rendering</li>
 
 <li>Sprite Rotation</li>
 
-<li>Gradient</li>
+<li>Sprite Scaling</li>
+
+<li>Keyboard Interaction</li>
+
+<li>Mouse Drawing</li>
 
 </ul>
 
-<a href="projects/raster/800_interactional.html" class="project-btn">
-View Project
+<a href="projects/raster/800_interactional.html">
+
+View Demo
+
 </a>
 
 </div>
@@ -161,7 +183,7 @@ View Project
 
 <p>
 
-Disaster Evacuation Web Application
+Disaster Evacuation Web Application.
 
 </p>
 
@@ -169,7 +191,7 @@ Disaster Evacuation Web Application
 
 <li>Google Maps</li>
 
-<li>GPS Location</li>
+<li>GPS</li>
 
 <li>Evacuation Center</li>
 
@@ -179,7 +201,7 @@ Disaster Evacuation Web Application
 
 </ul>
 
-<a href="#" class="project-btn">
+<a href="#">
 
 Coming Soon
 
@@ -191,7 +213,7 @@ Coming Soon
 
 </section>
 
-<section id="education">
+<section>
 
 <h2>Education</h2>
 
@@ -201,7 +223,7 @@ Coming Soon
 
 <p>
 
-University Student
+Bachelor Degree
 
 </p>
 
@@ -211,7 +233,7 @@ Interested in
 
 Web Development
 
-Graphics Programming
+Computer Graphics
 
 Software Engineering
 
@@ -225,13 +247,15 @@ Software Engineering
 
 <h2>Contact</h2>
 
-<div class="contact">
+<div class="card">
 
 <p>Email : your@email.com</p>
 
 <p>GitHub : github.com/yourusername</p>
 
-<p>Location : Thailand</p>
+<p>Phone : 08X-XXX-XXXX</p>
+
+<p>Thailand</p>
 
 </div>
 
